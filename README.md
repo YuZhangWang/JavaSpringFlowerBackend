@@ -30,7 +30,7 @@
 | 原始目录 | `Java/22SpringFlowerBackend` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaSpringFlowerBackend`](https://github.com/YuZhangWang/JavaSpringFlowerBackend) |
-| 配套博客 | [Spring Flower Backend](https://yuzhang.wang/project-java-spring-flower-backend/) |
+| 配套博客 | [Spring Flower Backend](https://yuzhang.wang/282-java-spring-flower-backend/) |
 
 ## 目录结构
 
@@ -139,7 +139,7 @@ mvn clean package
 
 ## 相关文章
 
-- 博客文章：[Spring Flower Backend](https://yuzhang.wang/project-java-spring-flower-backend/)
+- 博客文章：[Spring Flower Backend](https://yuzhang.wang/282-java-spring-flower-backend/)
 - GitHub 仓库：[JavaSpringFlowerBackend](https://github.com/YuZhangWang/JavaSpringFlowerBackend)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
